@@ -1,6 +1,19 @@
-termid: 1.1
-lang: eng
-terms:
-  - term: quantity
+---
+data:
+  identifier: '1.1'
+  localized_concepts:
+    eng: '1.1'
+status: valid
+schema_version: '3'
+---
+data:
+  language_code: eng
+  entry_status: valid
+  definition:
+  - content: A term created by the OIDC editorial walkthrough.
+    has_definition_type: intensional
+  terms:
+  - type: expression
     normative_status: preferred
-definition: property of a phenomenon, body, or substance that may be distinguished qualitatively
+    designation: walkthrough term
+id: '1.1'
