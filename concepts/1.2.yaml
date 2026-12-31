@@ -1,0 +1,28 @@
+---
+data:
+  identifier: '1.2'
+  localized_concepts:
+    eng: '1.2'
+status: valid
+schema_version: '3'
+---
+data:
+  language_code: eng
+  entry_status: valid
+  definition:
+  - content: A typed definition.
+    type: intensional
+  notes:
+  - content: A sourced note.
+    sources:
+    - type: authoritative
+      status: modified
+      origin:
+        ref:
+          source: 'ISO 9000:2015'
+          id: 3.4.5
+  terms:
+  - type: expression
+    normative_status: preferred
+    designation: typed term
+id: '1.2'
